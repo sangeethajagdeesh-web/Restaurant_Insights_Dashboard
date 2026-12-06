@@ -8,7 +8,11 @@ An interactive Tableau dashboard built from a real 12,000+ row restaurant order 
 ## Dashboard Preview
 
 ### Restaurant Insights Dashboard (Tableau)
-![Restaurant Insights Dashboard]()
+![Restaurant Insights Dashboard](screenshots/Restaurant_Insights_dashboard.png)
+
+### Supporting Excel Work
+![Pivot Tables](screenshots/Pivot_Tables.png)
+![Formulas](screenshots/Formulas.png)
 
 ---
 
