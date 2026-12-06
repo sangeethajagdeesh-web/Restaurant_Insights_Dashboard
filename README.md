@@ -1,5 +1,5 @@
 # Restaurant-Insights-Dashboard
-Excel dashboard analyzing 12K+ restaurant orders — PivotTables, slicers, and advanced formulas
+Tableau dashboard analyzing 12K+ restaurant orders 
 
 An interactive Tableau dashboard built from a real 12,000+ row restaurant order dataset. The data was prepared in Excel (raw CSV through cleaning, cross-table joins, order-level aggregation, and pivot analysis), and Tableau connects to the cleaned workbook for the dashboard.
 
